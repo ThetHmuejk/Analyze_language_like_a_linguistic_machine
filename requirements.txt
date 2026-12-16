@@ -1,0 +1,6 @@
+fastapi>=0.115
+uvicorn[standard]>=0.30
+nltk>=3.8.1
+spacy>=3.7
+burmesenlp>=1.2.0
+python-pptx>=0.6.23

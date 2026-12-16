@@ -1,0 +1,1536 @@
+{
+  "language": "burmese",
+  "language_label": "Burmese / Myanmar",
+  "input_text": "ဒေါ်အောင်ဆန်းစုကြည် ရန်ကုန်တက္ကသိုလ်တွင် စာသင်ယူခဲ့သည်။ ကျောင်းသားများသည် မနက်ဖြန် စာကြည့်တိုက်သို့ သွားကြမယ်။",
+  "engine": "burmesenlp rule-based pipeline",
+  "notes": [
+    "Burmese analysis is rule-based and gazetteer-based; it is designed for education and demonstration rather than production-grade linguistic accuracy.",
+    "Burmese writing often does not use spaces between words, so word segmentation is a major part of the pipeline.",
+    "Chunk output is post-processed to distinguish subject/topic noun phrases from location/direction postpositional phrases and to merge orphaned verb endings when possible."
+  ],
+  "summary": {
+    "sentence_count": 2,
+    "word_token_count": 19,
+    "syllable_count": 32,
+    "stopword_count": 8,
+    "chunk_count": 7,
+    "entity_count": 2,
+    "wordnet_entry_count": 8
+  },
+  "tokenization": {
+    "sentences": [
+      "ဒေါ်အောင်ဆန်းစုကြည် ရန်ကုန်တက္ကသိုလ်တွင် စာသင်ယူခဲ့သည်။",
+      " ကျောင်းသားများသည် မနက်ဖြန် စာကြည့်တိုက်သို့ သွားကြမယ်။"
+    ],
+    "words": [
+      "ဒေါ်အောင်ဆန်းစုကြည်",
+      "ရန်ကုန်",
+      "တက္ကသိုလ်",
+      "တွင်",
+      "စာသင်",
+      "ယူ",
+      "ခဲ့",
+      "သည်",
+      "။",
+      "ကျောင်းသား",
+      "များ",
+      "သည်",
+      "မနက်ဖြန်",
+      "စာကြည့်တိုက်",
+      "သို့",
+      "သွား",
+      "ကြ",
+      "မယ်",
+      "။"
+    ],
+    "syllables": [
+      "ဒေါ်",
+      "အောင်",
+      "ဆန်း",
+      "စု",
+      "ကြည်",
+      "ရန်",
+      "ကုန်",
+      "တက္က",
+      "သိုလ်",
+      "တွင်",
+      "စာ",
+      "သင်",
+      "ယူ",
+      "ခဲ့",
+      "သည်",
+      "။",
+      "ကျောင်း",
+      "သား",
+      "များ",
+      "သည်",
+      "မ",
+      "နက်",
+      "ဖြန်",
+      "စာ",
+      "ကြ",
+      "ည့်",
+      "တိုက်",
+      "သို့",
+      "သွား",
+      "ကြ",
+      "မယ်",
+      "။"
+    ],
+    "word_label": "Word tokens",
+    "syllable_label": "Syllable tokens"
+  },
+  "pos_tagging": [
+    {
+      "token": "ဒေါ်အောင်ဆန်းစုကြည်",
+      "tag": "PROPN",
+      "description": "proper noun"
+    },
+    {
+      "token": "ရန်ကုန်",
+      "tag": "PROPN",
+      "description": "proper noun"
+    },
+    {
+      "token": "တက္ကသိုလ်",
+      "tag": "PROPN",
+      "description": "proper noun"
+    },
+    {
+      "token": "တွင်",
+      "tag": "POSTP",
+      "description": "postposition"
+    },
+    {
+      "token": "စာသင်",
+      "tag": "VERB",
+      "description": "verb"
+    },
+    {
+      "token": "ယူ",
+      "tag": "VERB",
+      "description": "verb"
+    },
+    {
+      "token": "ခဲ့",
+      "tag": "AUX",
+      "description": "auxiliary verb"
+    },
+    {
+      "token": "သည်",
+      "tag": "SFP",
+      "description": "sentence-final particle"
+    },
+    {
+      "token": "။",
+      "tag": "PUNCT",
+      "description": "punctuation"
+    },
+    {
+      "token": "ကျောင်းသား",
+      "tag": "NOUN",
+      "description": "noun"
+    },
+    {
+      "token": "များ",
+      "tag": "PART",
+      "description": "particle"
+    },
+    {
+      "token": "သည်",
+      "tag": "POSTP",
+      "description": "postposition"
+    },
+    {
+      "token": "မနက်ဖြန်",
+      "tag": "NOUN",
+      "description": "noun"
+    },
+    {
+      "token": "စာကြည့်တိုက်",
+      "tag": "NOUN",
+      "description": "noun"
+    },
+    {
+      "token": "သို့",
+      "tag": "POSTP",
+      "description": "postposition"
+    },
+    {
+      "token": "သွား",
+      "tag": "VERB",
+      "description": "verb"
+    },
+    {
+      "token": "ကြ",
+      "tag": "PART",
+      "description": "particle"
+    },
+    {
+      "token": "မယ်",
+      "tag": "POSTP",
+      "description": "postposition"
+    },
+    {
+      "token": "။",
+      "tag": "PUNCT",
+      "description": "punctuation"
+    }
+  ],
+  "morphological_analysis": [
+    {
+      "token": "ဒေါ်အောင်ဆန်းစုကြည်",
+      "root": "ဒေါ်",
+      "stem": "ဒေါ်",
+      "lemma": "ဒေါ်",
+      "syllables": [
+        "ဒေါ်",
+        "အောင်",
+        "ဆန်း",
+        "စု",
+        "ကြည်"
+      ],
+      "structure": "ဒေါ် + အောင် + ဆန်း + စု + ကြည်",
+      "morphemes": [],
+      "kind": "multi-syllabic word",
+      "changed": false,
+      "note": "Shown as a syllable/morpheme sequence; the first syllable is only a root candidate because Burmese compounds need dictionary context."
+    },
+    {
+      "token": "ရန်ကုန်",
+      "root": "ရန်",
+      "stem": "ရန်",
+      "lemma": "ရန်",
+      "syllables": [
+        "ရန်",
+        "ကုန်"
+      ],
+      "structure": "ရန် + ကုန်",
+      "morphemes": [],
+      "kind": "multi-syllabic word",
+      "changed": false,
+      "note": "Shown as a syllable/morpheme sequence; the first syllable is only a root candidate because Burmese compounds need dictionary context."
+    },
+    {
+      "token": "တက္ကသိုလ်",
+      "root": "တက္က",
+      "stem": "တက္က",
+      "lemma": "တက္က",
+      "syllables": [
+        "တက္က",
+        "သိုလ်"
+      ],
+      "structure": "တက္က + သိုလ်",
+      "morphemes": [],
+      "kind": "multi-syllabic word",
+      "changed": false,
+      "note": "Shown as a syllable/morpheme sequence; the first syllable is only a root candidate because Burmese compounds need dictionary context."
+    },
+    {
+      "token": "တွင်",
+      "root": "-",
+      "stem": "-",
+      "lemma": "-",
+      "syllables": [
+        "တွင်"
+      ],
+      "structure": "တွင်",
+      "morphemes": [
+        {
+          "morpheme": "တွင်",
+          "role": "formal location postposition"
+        }
+      ],
+      "kind": "bound grammatical morpheme",
+      "changed": true,
+      "note": "formal location postposition"
+    },
+    {
+      "token": "စာသင်",
+      "root": "စာ",
+      "stem": "စာ",
+      "lemma": "စာ",
+      "syllables": [
+        "စာ",
+        "သင်"
+      ],
+      "structure": "စာ + သင်",
+      "morphemes": [],
+      "kind": "multi-syllabic word",
+      "changed": false,
+      "note": "Shown as a syllable/morpheme sequence; the first syllable is only a root candidate because Burmese compounds need dictionary context."
+    },
+    {
+      "token": "ယူ",
+      "root": "ယူ",
+      "stem": "ယူ",
+      "lemma": "ယူ",
+      "syllables": [
+        "ယူ"
+      ],
+      "structure": "ယူ",
+      "morphemes": [],
+      "kind": "single-syllable form",
+      "changed": false,
+      "note": "No affix was separated by this educational rule-based analyzer."
+    },
+    {
+      "token": "ခဲ့",
+      "root": "-",
+      "stem": "-",
+      "lemma": "-",
+      "syllables": [
+        "ခဲ့"
+      ],
+      "structure": "ခဲ့",
+      "morphemes": [
+        {
+          "morpheme": "ခဲ့",
+          "role": "past/perfect auxiliary"
+        }
+      ],
+      "kind": "bound grammatical morpheme",
+      "changed": true,
+      "note": "past/perfect auxiliary"
+    },
+    {
+      "token": "သည်",
+      "root": "-",
+      "stem": "-",
+      "lemma": "-",
+      "syllables": [
+        "သည်"
+      ],
+      "structure": "သည်",
+      "morphemes": [
+        {
+          "morpheme": "သည်",
+          "role": "postposition or sentence-final marker depending on context"
+        }
+      ],
+      "kind": "bound grammatical morpheme",
+      "changed": true,
+      "note": "postposition or sentence-final marker depending on context"
+    },
+    {
+      "token": "။",
+      "root": "။",
+      "stem": "။",
+      "lemma": "။",
+      "syllables": [
+        "။"
+      ],
+      "structure": "။",
+      "morphemes": [],
+      "kind": "single-syllable form",
+      "changed": false,
+      "note": "No affix was separated by this educational rule-based analyzer."
+    },
+    {
+      "token": "ကျောင်းသား",
+      "root": "ကျောင်း",
+      "stem": "ကျောင်း",
+      "lemma": "ကျောင်း",
+      "syllables": [
+        "ကျောင်း",
+        "သား"
+      ],
+      "structure": "ကျောင်း + သား",
+      "morphemes": [],
+      "kind": "multi-syllabic word",
+      "changed": false,
+      "note": "Shown as a syllable/morpheme sequence; the first syllable is only a root candidate because Burmese compounds need dictionary context."
+    },
+    {
+      "token": "များ",
+      "root": "-",
+      "stem": "-",
+      "lemma": "-",
+      "syllables": [
+        "များ"
+      ],
+      "structure": "များ",
+      "morphemes": [
+        {
+          "morpheme": "များ",
+          "role": "plural marker"
+        }
+      ],
+      "kind": "bound grammatical morpheme",
+      "changed": true,
+      "note": "plural marker"
+    },
+    {
+      "token": "သည်",
+      "root": "-",
+      "stem": "-",
+      "lemma": "-",
+      "syllables": [
+        "သည်"
+      ],
+      "structure": "သည်",
+      "morphemes": [
+        {
+          "morpheme": "သည်",
+          "role": "postposition or sentence-final marker depending on context"
+        }
+      ],
+      "kind": "bound grammatical morpheme",
+      "changed": true,
+      "note": "postposition or sentence-final marker depending on context"
+    },
+    {
+      "token": "မနက်ဖြန်",
+      "root": "မ",
+      "stem": "မ",
+      "lemma": "မ",
+      "syllables": [
+        "မ",
+        "နက်",
+        "ဖြန်"
+      ],
+      "structure": "မ + နက် + ဖြန်",
+      "morphemes": [],
+      "kind": "multi-syllabic word",
+      "changed": false,
+      "note": "Shown as a syllable/morpheme sequence; the first syllable is only a root candidate because Burmese compounds need dictionary context."
+    },
+    {
+      "token": "စာကြည့်တိုက်",
+      "root": "စာ",
+      "stem": "စာ",
+      "lemma": "စာ",
+      "syllables": [
+        "စာ",
+        "ကြ",
+        "ည့်",
+        "တိုက်"
+      ],
+      "structure": "စာ + ကြ + ည့် + တိုက်",
+      "morphemes": [],
+      "kind": "multi-syllabic word",
+      "changed": false,
+      "note": "Shown as a syllable/morpheme sequence; the first syllable is only a root candidate because Burmese compounds need dictionary context."
+    },
+    {
+      "token": "သို့",
+      "root": "-",
+      "stem": "-",
+      "lemma": "-",
+      "syllables": [
+        "သို့"
+      ],
+      "structure": "သို့",
+      "morphemes": [
+        {
+          "morpheme": "သို့",
+          "role": "direction postposition"
+        }
+      ],
+      "kind": "bound grammatical morpheme",
+      "changed": true,
+      "note": "direction postposition"
+    },
+    {
+      "token": "သွား",
+      "root": "သွား",
+      "stem": "သွား",
+      "lemma": "သွား",
+      "syllables": [
+        "သွား"
+      ],
+      "structure": "သွား",
+      "morphemes": [],
+      "kind": "single-syllable form",
+      "changed": false,
+      "note": "No affix was separated by this educational rule-based analyzer."
+    },
+    {
+      "token": "ကြ",
+      "root": "-",
+      "stem": "-",
+      "lemma": "-",
+      "syllables": [
+        "ကြ"
+      ],
+      "structure": "ကြ",
+      "morphemes": [
+        {
+          "morpheme": "ကြ",
+          "role": "plural/imperative particle"
+        }
+      ],
+      "kind": "bound grammatical morpheme",
+      "changed": true,
+      "note": "plural/imperative particle"
+    },
+    {
+      "token": "မယ်",
+      "root": "-",
+      "stem": "-",
+      "lemma": "-",
+      "syllables": [
+        "မယ်"
+      ],
+      "structure": "မယ်",
+      "morphemes": [
+        {
+          "morpheme": "မယ်",
+          "role": "future/prospective marker"
+        }
+      ],
+      "kind": "bound grammatical morpheme",
+      "changed": true,
+      "note": "future/prospective marker"
+    },
+    {
+      "token": "။",
+      "root": "။",
+      "stem": "။",
+      "lemma": "။",
+      "syllables": [
+        "။"
+      ],
+      "structure": "။",
+      "morphemes": [],
+      "kind": "single-syllable form",
+      "changed": false,
+      "note": "No affix was separated by this educational rule-based analyzer."
+    }
+  ],
+  "stopword_removal": {
+    "kept_tokens": [
+      "ဒေါ်အောင်ဆန်းစုကြည်",
+      "ရန်ကုန်",
+      "တက္ကသိုလ်",
+      "စာသင်",
+      "ယူ",
+      "။",
+      "ကျောင်းသား",
+      "မနက်ဖြန်",
+      "စာကြည့်တိုက်",
+      "သွား",
+      "။"
+    ],
+    "removed_stopwords": [
+      "တွင်",
+      "ခဲ့",
+      "သည်",
+      "များ",
+      "သည်",
+      "သို့",
+      "ကြ",
+      "မယ်"
+    ],
+    "stopword_list_size": 65
+  },
+  "chunking": {
+    "chunks": [
+      {
+        "type": "NP",
+        "text": "ဒေါ်အောင်ဆန်းစုကြည်",
+        "tokens": [
+          "ဒေါ်အောင်ဆန်းစုကြည်"
+        ],
+        "pos_tags": [
+          "PROPN"
+        ],
+        "start": 0,
+        "end": 0,
+        "features": {
+          "entity": "PERSON",
+          "gender": "female",
+          "source": "female_names"
+        }
+      },
+      {
+        "type": "NP",
+        "text": "ရန်ကုန်တက္ကသိုလ်",
+        "tokens": [
+          "ရန်ကုန်",
+          "တက္ကသိုလ်"
+        ],
+        "pos_tags": [
+          "PROPN",
+          "PROPN"
+        ],
+        "start": 1,
+        "end": 2,
+        "features": {
+          "entity": "UNIVERSITY",
+          "source": "universities"
+        }
+      },
+      {
+        "type": "VP",
+        "text": "စာသင်",
+        "tokens": [
+          "စာသင်"
+        ],
+        "pos_tags": [
+          "VERB"
+        ],
+        "start": 4,
+        "end": 4,
+        "features": {}
+      },
+      {
+        "type": "VP",
+        "text": "ယူခဲ့သည်",
+        "tokens": [
+          "ယူ",
+          "ခဲ့",
+          "သည်"
+        ],
+        "pos_tags": [
+          "VERB",
+          "AUX",
+          "SFP"
+        ],
+        "start": 5,
+        "end": 7,
+        "features": {
+          "final_particle_role": "postposition or sentence-final marker depending on context"
+        }
+      },
+      {
+        "type": "NP",
+        "text": "ကျောင်းသားများသည်",
+        "tokens": [
+          "ကျောင်းသား",
+          "များ",
+          "သည်"
+        ],
+        "pos_tags": [
+          "NOUN",
+          "PART",
+          "POSTP"
+        ],
+        "start": 9,
+        "end": 11,
+        "features": {
+          "case_role": "subject/topic",
+          "final_particle_role": "postposition or sentence-final marker depending on context"
+        }
+      },
+      {
+        "type": "PP",
+        "text": "မနက်ဖြန်စာကြည့်တိုက်သို့",
+        "tokens": [
+          "မနက်ဖြန်",
+          "စာကြည့်တိုက်",
+          "သို့"
+        ],
+        "pos_tags": [
+          "NOUN",
+          "NOUN",
+          "POSTP"
+        ],
+        "start": 12,
+        "end": 14,
+        "features": {
+          "final_particle_role": "direction postposition"
+        }
+      },
+      {
+        "type": "VP",
+        "text": "သွားကြမယ်",
+        "tokens": [
+          "သွား",
+          "ကြ",
+          "မယ်"
+        ],
+        "pos_tags": [
+          "VERB",
+          "PART",
+          "POSTP"
+        ],
+        "start": 15,
+        "end": 17,
+        "features": {
+          "final_particle_role": "future/prospective marker",
+          "merged_clause_ending": "မယ်"
+        }
+      }
+    ],
+    "tree": "Burmese phrases are returned as structured token spans.",
+    "grammar": "Rule-based NP/VP/PP phrase grouping"
+  },
+  "named_entity_recognition": [
+    {
+      "text": "ဒေါ်အောင်ဆန်းစုကြည်",
+      "label": "PERSON",
+      "description": "person",
+      "start_token": 0,
+      "end_token": 0,
+      "attributes": {
+        "gender": "female",
+        "source": "female_names"
+      },
+      "start_char": 0,
+      "end_char": 19
+    },
+    {
+      "text": "ရန်ကုန်တက္ကသိုလ်",
+      "label": "UNIVERSITY",
+      "description": "university or educational institution",
+      "start_token": 1,
+      "end_token": 2,
+      "attributes": {
+        "source": "universities"
+      },
+      "start_char": 20,
+      "end_char": 36
+    }
+  ],
+  "wordnet": {
+    "available": true,
+    "entries": [
+      {
+        "term": "ရန်ကုန်",
+        "lookup_term": "city",
+        "pos": "n",
+        "status": "covered",
+        "synsets": [
+          {
+            "name": "city.n.01",
+            "pos": "n",
+            "definition": "a large and densely populated urban area; may include several independent administrative districts",
+            "examples": [
+              "Ancient Troy was a great city"
+            ],
+            "lemmas": [
+              "city",
+              "metropolis",
+              "urban center"
+            ],
+            "synonyms": [
+              "metropolis",
+              "urban center"
+            ],
+            "antonyms": [],
+            "hypernyms": [
+              {
+                "name": "municipality.n.01",
+                "label": "municipality",
+                "definition": "an urban district having corporate status and powers of self-government"
+              }
+            ],
+            "hyponyms": [
+              {
+                "name": "national_capital.n.01",
+                "label": "national capital",
+                "definition": "the capital city of a nation"
+              },
+              {
+                "name": "state_capital.n.01",
+                "label": "state capital",
+                "definition": "the capital city of a political subdivision of a country"
+              },
+              {
+                "name": "provincial_capital.n.01",
+                "label": "provincial capital",
+                "definition": "the capital city of a province"
+              }
+            ]
+          },
+          {
+            "name": "city.n.02",
+            "pos": "n",
+            "definition": "an incorporated administrative district established by state charter",
+            "examples": [
+              "the city raised the tax rate"
+            ],
+            "lemmas": [
+              "city"
+            ],
+            "synonyms": [],
+            "antonyms": [],
+            "hypernyms": [
+              {
+                "name": "administrative_district.n.01",
+                "label": "administrative district",
+                "definition": "a district defined for administrative purposes"
+              }
+            ],
+            "hyponyms": []
+          },
+          {
+            "name": "city.n.03",
+            "pos": "n",
+            "definition": "people living in a large densely populated municipality",
+            "examples": [
+              "the city voted for Republicans in 1994"
+            ],
+            "lemmas": [
+              "city",
+              "metropolis"
+            ],
+            "synonyms": [
+              "metropolis"
+            ],
+            "antonyms": [],
+            "hypernyms": [
+              {
+                "name": "municipality.n.02",
+                "label": "municipality",
+                "definition": "people living in a town or city having local self-government"
+              }
+            ],
+            "hyponyms": []
+          }
+        ],
+        "semantic_category": "proper place",
+        "related_terms": [
+          "မြို့",
+          "မြန်မာနိုင်ငံ"
+        ],
+        "burmese_note": "Yangon is represented through the general WordNet concept city because proper places need gazetteer knowledge.",
+        "lookup_mode": "curated Burmese-to-English WordNet bridge"
+      },
+      {
+        "term": "တက္ကသိုလ်",
+        "lookup_term": "university",
+        "pos": "n",
+        "status": "covered",
+        "synsets": [
+          {
+            "name": "university.n.01",
+            "pos": "n",
+            "definition": "the body of faculty and students at a university",
+            "examples": [],
+            "lemmas": [
+              "university"
+            ],
+            "synonyms": [],
+            "antonyms": [],
+            "hypernyms": [
+              {
+                "name": "body.n.02",
+                "label": "body",
+                "definition": "a group of persons associated by some common tie or occupation and regarded as an entity"
+              }
+            ],
+            "hyponyms": [
+              {
+                "name": "gown.n.02",
+                "label": "gown",
+                "definition": "the members of a university as distinguished from the other residents of the town in which the university is located"
+              },
+              {
+                "name": "varsity.n.01",
+                "label": "varsity",
+                "definition": "a British abbreviation of `university'; usually refers to Oxford University or Cambridge University"
+              }
+            ]
+          },
+          {
+            "name": "university.n.02",
+            "pos": "n",
+            "definition": "establishment where a seat of higher learning is housed, including administrative and living quarters as well as facilities for research and teaching",
+            "examples": [],
+            "lemmas": [
+              "university"
+            ],
+            "synonyms": [],
+            "antonyms": [],
+            "hypernyms": [
+              {
+                "name": "establishment.n.04",
+                "label": "establishment",
+                "definition": "a public or private structure (business or governmental or educational) including buildings and equipment for business or residence"
+              }
+            ],
+            "hyponyms": [
+              {
+                "name": "redbrick_university.n.01",
+                "label": "redbrick university",
+                "definition": "(British informal) a provincial British university of relatively recent founding; distinguished from Oxford University and Cambridge University"
+              },
+              {
+                "name": "oxbridge.n.01",
+                "label": "oxbridge",
+                "definition": "general term for an ancient and prestigious and privileged university (especially Oxford University or Cambridge University)"
+              },
+              {
+                "name": "city_university.n.01",
+                "label": "city university",
+                "definition": "an urban university in a large city"
+              }
+            ]
+          },
+          {
+            "name": "university.n.03",
+            "pos": "n",
+            "definition": "a large and diverse institution of higher learning created to educate for life and for a profession and to grant degrees",
+            "examples": [],
+            "lemmas": [
+              "university"
+            ],
+            "synonyms": [],
+            "antonyms": [],
+            "hypernyms": [
+              {
+                "name": "educational_institution.n.01",
+                "label": "educational institution",
+                "definition": "an institution dedicated to education"
+              }
+            ],
+            "hyponyms": [
+              {
+                "name": "open_university.n.01",
+                "label": "open university",
+                "definition": "a British university that is open to people without formal academic qualifications and where teaching is by correspondence or broadcasting or summer school"
+              },
+              {
+                "name": "multiversity.n.01",
+                "label": "multiversity",
+                "definition": "a university system having several separate campuses and colleges and research centers"
+              }
+            ]
+          }
+        ],
+        "semantic_category": "educational institution",
+        "related_terms": [
+          "ကျောင်း",
+          "ကျောင်းသား",
+          "ပါမောက္ခ"
+        ],
+        "burmese_note": "Higher-education institution.",
+        "lookup_mode": "curated Burmese-to-English WordNet bridge"
+      },
+      {
+        "term": "စာသင်",
+        "lookup_term": "study",
+        "pos": "v",
+        "status": "covered",
+        "synsets": [
+          {
+            "name": "analyze.v.01",
+            "pos": "v",
+            "definition": "consider in detail and subject to an analysis in order to discover essential features or meaning",
+            "examples": [
+              "analyze a sonnet by Shakespeare",
+              "analyze the evidence in a criminal trial"
+            ],
+            "lemmas": [
+              "analyze",
+              "analyse",
+              "study",
+              "examine",
+              "canvass",
+              "canvas"
+            ],
+            "synonyms": [
+              "analyze",
+              "analyse",
+              "examine",
+              "canvass",
+              "canvas"
+            ],
+            "antonyms": [],
+            "hypernyms": [],
+            "hyponyms": [
+              {
+                "name": "view.v.02",
+                "label": "view",
+                "definition": "look at carefully; study mentally"
+              },
+              {
+                "name": "assay.v.01",
+                "label": "assay",
+                "definition": "analyze (chemical substances)"
+              },
+              {
+                "name": "review.v.01",
+                "label": "review",
+                "definition": "look at again; examine again"
+              }
+            ]
+          },
+          {
+            "name": "study.v.02",
+            "pos": "v",
+            "definition": "be a student; follow a course of study; be enrolled at an institute of learning",
+            "examples": [],
+            "lemmas": [
+              "study"
+            ],
+            "synonyms": [],
+            "antonyms": [],
+            "hypernyms": [],
+            "hyponyms": [
+              {
+                "name": "major.v.01",
+                "label": "major",
+                "definition": "have as one's principal field of study"
+              }
+            ]
+          },
+          {
+            "name": "study.v.03",
+            "pos": "v",
+            "definition": "give careful consideration to",
+            "examples": [
+              "consider the possibility of moving"
+            ],
+            "lemmas": [
+              "study",
+              "consider"
+            ],
+            "synonyms": [
+              "consider"
+            ],
+            "antonyms": [],
+            "hypernyms": [
+              {
+                "name": "chew_over.v.01",
+                "label": "chew over",
+                "definition": "reflect deeply on a subject"
+              }
+            ],
+            "hyponyms": [
+              {
+                "name": "compare.v.03",
+                "label": "compare",
+                "definition": "consider or describe as similar, equal, or analogous"
+              },
+              {
+                "name": "factor.v.03",
+                "label": "factor",
+                "definition": "consider as relevant when making a decision"
+              }
+            ]
+          }
+        ],
+        "semantic_category": "education verb",
+        "related_terms": [
+          "ကျောင်း",
+          "ကျောင်းသား",
+          "စာ"
+        ],
+        "burmese_note": "Depending on context, စာသင် can mean study/learn or teach; this educational entry uses the learning sense.",
+        "lookup_mode": "curated Burmese-to-English WordNet bridge"
+      },
+      {
+        "term": "ယူ",
+        "lookup_term": "take",
+        "pos": "v",
+        "status": "covered",
+        "synsets": [
+          {
+            "name": "take.v.01",
+            "pos": "v",
+            "definition": "carry out",
+            "examples": [
+              "take action",
+              "take steps"
+            ],
+            "lemmas": [
+              "take"
+            ],
+            "synonyms": [],
+            "antonyms": [],
+            "hypernyms": [
+              {
+                "name": "act.v.01",
+                "label": "act",
+                "definition": "perform an action, or work out or perform (an action)"
+              }
+            ],
+            "hyponyms": []
+          },
+          {
+            "name": "take.v.02",
+            "pos": "v",
+            "definition": "require (time or space)",
+            "examples": [
+              "It took three hours to get to work this morning",
+              "This event occupied a very short time"
+            ],
+            "lemmas": [
+              "take",
+              "occupy",
+              "use up"
+            ],
+            "synonyms": [
+              "occupy",
+              "use up"
+            ],
+            "antonyms": [],
+            "hypernyms": [
+              {
+                "name": "use.v.03",
+                "label": "use",
+                "definition": "use up, consume fully"
+              }
+            ],
+            "hyponyms": [
+              {
+                "name": "be.v.10",
+                "label": "be",
+                "definition": "spend or use time"
+              }
+            ]
+          },
+          {
+            "name": "lead.v.01",
+            "pos": "v",
+            "definition": "take somebody somewhere",
+            "examples": [
+              "We lead him to our chief",
+              "can you take me to the main entrance?"
+            ],
+            "lemmas": [
+              "lead",
+              "take",
+              "direct",
+              "conduct",
+              "guide"
+            ],
+            "synonyms": [
+              "lead",
+              "direct",
+              "conduct",
+              "guide"
+            ],
+            "antonyms": [],
+            "hypernyms": [],
+            "hyponyms": [
+              {
+                "name": "mislead.v.01",
+                "label": "mislead",
+                "definition": "lead someone in the wrong direction or give someone wrong directions"
+              },
+              {
+                "name": "beacon.v.02",
+                "label": "beacon",
+                "definition": "guide with a beacon"
+              },
+              {
+                "name": "hand.v.02",
+                "label": "hand",
+                "definition": "guide or conduct or usher somewhere"
+              }
+            ]
+          }
+        ],
+        "semantic_category": "action verb",
+        "related_terms": [
+          "ပေး",
+          "ရယူ"
+        ],
+        "burmese_note": "Take or receive; in combinations it can support study/learning meanings.",
+        "lookup_mode": "curated Burmese-to-English WordNet bridge"
+      },
+      {
+        "term": "ကျောင်းသား",
+        "lookup_term": "student",
+        "pos": "n",
+        "status": "covered",
+        "synsets": [
+          {
+            "name": "student.n.01",
+            "pos": "n",
+            "definition": "a learner who is enrolled in an educational institution",
+            "examples": [],
+            "lemmas": [
+              "student",
+              "pupil",
+              "educatee"
+            ],
+            "synonyms": [
+              "pupil",
+              "educatee"
+            ],
+            "antonyms": [],
+            "hypernyms": [
+              {
+                "name": "enrollee.n.01",
+                "label": "enrollee",
+                "definition": "a person who enrolls in (or is enrolled in) a class or course of study"
+              }
+            ],
+            "hyponyms": [
+              {
+                "name": "law_student.n.01",
+                "label": "law student",
+                "definition": "a student in law school"
+              },
+              {
+                "name": "withdrawer.n.05",
+                "label": "withdrawer",
+                "definition": "a student who withdraws from the educational institution in which he or she was enrolled"
+              },
+              {
+                "name": "wykehamist.n.01",
+                "label": "wykehamist",
+                "definition": "a student enrolled in (or graduated from) Winchester College"
+              }
+            ]
+          },
+          {
+            "name": "scholar.n.01",
+            "pos": "n",
+            "definition": "a learned person (especially in the humanities); someone who by long study has gained mastery in one or more disciplines",
+            "examples": [],
+            "lemmas": [
+              "scholar",
+              "scholarly person",
+              "bookman",
+              "student"
+            ],
+            "synonyms": [
+              "scholar",
+              "scholarly person",
+              "bookman"
+            ],
+            "antonyms": [],
+            "hypernyms": [
+              {
+                "name": "intellectual.n.01",
+                "label": "intellectual",
+                "definition": "a person who uses the mind creatively"
+              }
+            ],
+            "hyponyms": [
+              {
+                "name": "theologian.n.01",
+                "label": "theologian",
+                "definition": "someone who is learned in theology or who speculates about theology"
+              },
+              {
+                "name": "scholiast.n.01",
+                "label": "scholiast",
+                "definition": "a scholar who writes explanatory notes on an author (especially an ancient commentator on a classical author)"
+              },
+              {
+                "name": "licentiate.n.01",
+                "label": "licentiate",
+                "definition": "holds a license (degree) from a (European) university"
+              }
+            ]
+          }
+        ],
+        "semantic_category": "person",
+        "related_terms": [
+          "ကျောင်း",
+          "တက္ကသိုလ်",
+          "ဆရာ"
+        ],
+        "burmese_note": "A learner at a school or university.",
+        "lookup_mode": "curated Burmese-to-English WordNet bridge"
+      },
+      {
+        "term": "မနက်ဖြန်",
+        "lookup_term": "tomorrow",
+        "pos": "n",
+        "status": "covered",
+        "synsets": [
+          {
+            "name": "tomorrow.n.01",
+            "pos": "n",
+            "definition": "the day after today",
+            "examples": [
+              "what are our tasks for tomorrow?"
+            ],
+            "lemmas": [
+              "tomorrow"
+            ],
+            "synonyms": [],
+            "antonyms": [],
+            "hypernyms": [
+              {
+                "name": "day.n.01",
+                "label": "day",
+                "definition": "time for Earth to make a complete rotation on its axis"
+              }
+            ],
+            "hyponyms": []
+          },
+          {
+            "name": "tomorrow.n.02",
+            "pos": "n",
+            "definition": "the near future",
+            "examples": [
+              "tomorrow's world",
+              "everyone hopes for a better tomorrow"
+            ],
+            "lemmas": [
+              "tomorrow"
+            ],
+            "synonyms": [],
+            "antonyms": [],
+            "hypernyms": [
+              {
+                "name": "future.n.01",
+                "label": "future",
+                "definition": "the time yet to come"
+              }
+            ],
+            "hyponyms": []
+          }
+        ],
+        "semantic_category": "time",
+        "related_terms": [
+          "ဒီနေ့",
+          "မနက်"
+        ],
+        "burmese_note": "The day after today.",
+        "lookup_mode": "curated Burmese-to-English WordNet bridge"
+      },
+      {
+        "term": "စာကြည့်တိုက်",
+        "lookup_term": "library",
+        "pos": "n",
+        "status": "covered",
+        "synsets": [
+          {
+            "name": "library.n.01",
+            "pos": "n",
+            "definition": "a room where books are kept",
+            "examples": [
+              "they had brandy in the library"
+            ],
+            "lemmas": [
+              "library"
+            ],
+            "synonyms": [],
+            "antonyms": [],
+            "hypernyms": [
+              {
+                "name": "room.n.01",
+                "label": "room",
+                "definition": "an area within a building enclosed by walls and floor and ceiling"
+              }
+            ],
+            "hyponyms": []
+          },
+          {
+            "name": "library.n.02",
+            "pos": "n",
+            "definition": "a collection of literary documents or records kept for reference or borrowing",
+            "examples": [],
+            "lemmas": [
+              "library"
+            ],
+            "synonyms": [],
+            "antonyms": [],
+            "hypernyms": [
+              {
+                "name": "collection.n.01",
+                "label": "collection",
+                "definition": "several things grouped together or considered as a whole"
+              }
+            ],
+            "hyponyms": [
+              {
+                "name": "bibliotheca.n.01",
+                "label": "bibliotheca",
+                "definition": "a collection of books"
+              },
+              {
+                "name": "rental_collection.n.01",
+                "label": "rental collection",
+                "definition": "a collection of books that can be rented by readers in return for a small daily fee"
+              },
+              {
+                "name": "public_library.n.01",
+                "label": "public library",
+                "definition": "a nonprofit library maintained for public use"
+              }
+            ]
+          },
+          {
+            "name": "library.n.03",
+            "pos": "n",
+            "definition": "a depository built to contain books and other materials for reading and study",
+            "examples": [],
+            "lemmas": [
+              "library",
+              "depository library"
+            ],
+            "synonyms": [
+              "depository library"
+            ],
+            "antonyms": [],
+            "hypernyms": [
+              {
+                "name": "depository.n.01",
+                "label": "depository",
+                "definition": "a facility where things can be deposited for storage or safekeeping"
+              }
+            ],
+            "hyponyms": [
+              {
+                "name": "lending_library.n.01",
+                "label": "lending library",
+                "definition": "library that provides books for use outside the building"
+              },
+              {
+                "name": "athenaeum.n.02",
+                "label": "athenaeum",
+                "definition": "a place where reading materials are available"
+              }
+            ]
+          }
+        ],
+        "semantic_category": "place",
+        "related_terms": [
+          "စာအုပ်",
+          "ကျောင်း"
+        ],
+        "burmese_note": "Place where books and information resources are kept.",
+        "lookup_mode": "curated Burmese-to-English WordNet bridge"
+      },
+      {
+        "term": "သွား",
+        "lookup_term": "go",
+        "pos": "v",
+        "status": "covered",
+        "synsets": [
+          {
+            "name": "travel.v.01",
+            "pos": "v",
+            "definition": "change location; move, travel, or proceed, also metaphorically",
+            "examples": [
+              "How fast does your new car go?",
+              "We travelled from Rome to Naples by bus"
+            ],
+            "lemmas": [
+              "travel",
+              "go",
+              "move",
+              "locomote"
+            ],
+            "synonyms": [
+              "travel",
+              "move",
+              "locomote"
+            ],
+            "antonyms": [
+              "stay in place"
+            ],
+            "hypernyms": [],
+            "hyponyms": [
+              {
+                "name": "raft.v.02",
+                "label": "raft",
+                "definition": "travel by raft in water"
+              },
+              {
+                "name": "step.v.01",
+                "label": "step",
+                "definition": "shift or move by taking a step"
+              },
+              {
+                "name": "precede.v.04",
+                "label": "precede",
+                "definition": "move ahead (of others) in time or space"
+              }
+            ]
+          },
+          {
+            "name": "go.v.02",
+            "pos": "v",
+            "definition": "follow a procedure or take a course",
+            "examples": [
+              "We should go farther in this matter",
+              "She went through a lot of trouble"
+            ],
+            "lemmas": [
+              "go",
+              "proceed",
+              "move"
+            ],
+            "synonyms": [
+              "proceed",
+              "move"
+            ],
+            "antonyms": [],
+            "hypernyms": [
+              {
+                "name": "act.v.01",
+                "label": "act",
+                "definition": "perform an action, or work out or perform (an action)"
+              }
+            ],
+            "hyponyms": [
+              {
+                "name": "steamroller.v.02",
+                "label": "steamroller",
+                "definition": "proceed with great force"
+              },
+              {
+                "name": "work.v.09",
+                "label": "work",
+                "definition": "proceed towards a goal or along a path or through an activity"
+              },
+              {
+                "name": "venture.v.01",
+                "label": "venture",
+                "definition": "proceed somewhere despite the risk of possible dangers"
+              }
+            ]
+          },
+          {
+            "name": "go.v.03",
+            "pos": "v",
+            "definition": "move away from a place into another direction",
+            "examples": [
+              "Go away before I start to cry",
+              "The train departs at noon"
+            ],
+            "lemmas": [
+              "go",
+              "go away",
+              "depart"
+            ],
+            "synonyms": [
+              "go away",
+              "depart"
+            ],
+            "antonyms": [
+              "come"
+            ],
+            "hypernyms": [
+              {
+                "name": "exit.v.01",
+                "label": "exit",
+                "definition": "move out of or depart from"
+              }
+            ],
+            "hyponyms": [
+              {
+                "name": "shove_off.v.01",
+                "label": "shove off",
+                "definition": "leave; informal or rude"
+              }
+            ]
+          }
+        ],
+        "semantic_category": "motion verb",
+        "related_terms": [
+          "လာ",
+          "ရောက်"
+        ],
+        "burmese_note": "Move away from the speaker or toward a destination.",
+        "lookup_mode": "curated Burmese-to-English WordNet bridge"
+      }
+    ],
+    "coverage": {
+      "candidate_terms": 8,
+      "covered_terms": 8,
+      "shown_terms": 8,
+      "content_terms": 9,
+      "mapped_burmese_terms": 8,
+      "unmapped_content_terms": [
+        "ဒေါ်အောင်ဆန်းစုကြည်"
+      ]
+    },
+    "notes": [
+      "A complete Burmese WordNet is not bundled with this project, so common Burmese words are connected to WordNet through a small curated Burmese-to-English educational lexicon.",
+      "Unmapped Burmese words are reported rather than guessed; expand BURMESE_SEMANTIC_LEXICON to improve coverage for a specific lesson or domain."
+    ]
+  }
+}

@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bilingual Linguistics NLP Workbench</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'PadaukLocal', 'Noto Sans Myanmar', 'Padauk', 'Myanmar Text', 'system-ui', 'sans-serif'],
+            mono: ['JetBrains Mono', 'SFMono-Regular', 'Consolas', 'monospace']
+          },
+          colors: {
+            night: '#07111f',
+            panel: 'rgba(15, 23, 42, 0.72)',
+            aurora: '#38bdf8',
+            violet: '#8b5cf6',
+            mint: '#2dd4bf',
+            amberx: '#f59e0b'
+          },
+          boxShadow: {
+            glow: '0 0 42px rgba(56, 189, 248, .18)',
+            card: '0 20px 55px rgba(2, 8, 23, .38)'
+          }
+        }
+      }
+    }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Noto+Sans+Myanmar:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/styles.css?v=20251216">
+</head>
+<body class="min-h-screen bg-night font-sans text-slate-100 antialiased selection:bg-sky-400/30">
+  <div class="pointer-events-none fixed inset-0 overflow-hidden">
+    <div class="absolute -top-32 left-1/2 h-96 w-96 -translate-x-1/2 rounded-full bg-sky-500/20 blur-3xl"></div>
+    <div class="absolute right-[-10rem] top-32 h-[30rem] w-[30rem] rounded-full bg-violet-600/20 blur-3xl"></div>
+    <div class="absolute bottom-[-12rem] left-[-8rem] h-[28rem] w-[28rem] rounded-full bg-teal-500/15 blur-3xl"></div>
+    <div class="absolute inset-0 bg-grid opacity-[.18]"></div>
+  </div>
+
+  <div class="relative z-10 mx-auto max-w-7xl px-4 pb-16 sm:px-6 lg:px-8">
+    <header class="flex items-center justify-between py-6">
+      <div class="flex items-center gap-3">
+        <div class="flex h-11 w-11 items-center justify-center rounded-2xl border border-sky-300/30 bg-sky-400/10 shadow-glow">
+          <span class="bg-gradient-to-br from-sky-300 to-teal-200 bg-clip-text text-lg font-black text-transparent">NLP</span>
+        </div>
+        <div>
+          <p class="text-sm font-bold tracking-wide text-white">Linguistics Workbench</p>
+          <p class="text-xs text-slate-400">English + Burmese language analysis</p>
+        </div>
+      </div>
+      <div class="hidden items-center gap-2 rounded-full border border-white/10 bg-white/5 px-3 py-2 text-xs text-slate-300 sm:flex">
+        <span class="h-2 w-2 rounded-full bg-emerald-400"></span>
+        FastAPI NLP service
+      </div>
+    </header>
+
+    <section class="grid items-center gap-8 py-6 lg:grid-cols-[1.02fr_.98fr] lg:py-10">
+      <div>
+        <div class="mb-5 inline-flex items-center gap-2 rounded-full border border-sky-300/20 bg-sky-300/10 px-4 py-2 text-xs font-semibold uppercase tracking-[.22em] text-sky-200">
+          bilingual computational linguistics
+        </div>
+        <h1 class="max-w-3xl text-5xl font-black leading-[1.03] tracking-tight text-white sm:text-6xl">
+          Analyze language like a
+          <span class="bg-gradient-to-r from-sky-300 via-teal-200 to-violet-300 bg-clip-text text-transparent">linguistic machine</span>
+        </h1>
+        <p class="mt-6 max-w-2xl text-lg leading-8 text-slate-300">
+          Explore morphological structure, tokenization, POS tagging, stopword removal, chunking, named entity recognition, and WordNet semantic relations for English and Burmese in one interactive laboratory.
+        </p>
+        <div class="mt-7 flex flex-wrap gap-3">
+          <a href="#analyzer" class="rounded-2xl bg-gradient-to-r from-sky-400 to-teal-300 px-5 py-3 text-sm font-extrabold text-slate-950 shadow-glow transition hover:scale-[1.02]">Start analyzing</a>
+          <button id="downloadJsonTop" class="rounded-2xl border border-white/10 bg-white/5 px-5 py-3 text-sm font-bold text-slate-200 transition hover:border-sky-300/40 hover:bg-sky-300/10 disabled:cursor-not-allowed disabled:opacity-40" disabled>Download JSON</button>
+        </div>
+        <div class="mt-9 grid max-w-2xl grid-cols-3 gap-3">
+          <div class="rounded-2xl border border-white/10 bg-white/5 p-4">
+            <p class="text-2xl font-black text-white">7</p>
+            <p class="mt-1 text-xs text-slate-400">NLP stages</p>
+          </div>
+          <div class="rounded-2xl border border-white/10 bg-white/5 p-4">
+            <p class="text-2xl font-black text-white">2</p>
+            <p class="mt-1 text-xs text-slate-400">languages</p>
+          </div>
+          <div class="rounded-2xl border border-white/10 bg-white/5 p-4">
+            <p class="text-2xl font-black text-white">100%</p>
+            <p class="mt-1 text-xs text-slate-400">inspectable output</p>
+          </div>
+        </div>
+      </div>
+
+      <section id="analyzer" class="rounded-[2rem] border border-white/10 bg-panel p-5 shadow-card backdrop-blur-xl sm:p-6">
+        <div class="mb-5 flex items-center justify-between gap-3">
+          <div>
+            <h2 class="text-xl font-extrabold text-white">Input console</h2>
+            <p class="text-sm text-slate-400">Choose a language, load an example, or paste your own text.</p>
+          </div>
+          <div class="flex rounded-full border border-white/10 bg-slate-950/70 p-1 text-xs font-bold">
+            <button data-language-button="english" class="language-button whitespace-nowrap rounded-full px-3 py-2 transition">English</button>
+            <button data-language-button="burmese" class="language-button whitespace-nowrap rounded-full px-3 py-2 transition">မြန်မာ</button>
+          </div>
+        </div>
+
+        <div class="relative">
+          <textarea id="inputText" rows="9" class="w-full resize-none rounded-3xl border border-white/10 bg-slate-950/70 p-5 text-base leading-8 text-slate-100 outline-none transition placeholder:text-slate-600 focus:border-sky-300/50 focus:ring-4 focus:ring-sky-400/10" placeholder="Enter English or Burmese text..."></textarea>
+          <div class="pointer-events-none absolute bottom-4 right-4 rounded-full bg-white/5 px-3 py-1 text-xs text-slate-400"><span id="charCount">0</span> chars</div>
+        </div>
+
+        <div class="mt-4 flex flex-wrap items-center gap-3">
+          <button id="analyzeButton" class="group inline-flex items-center gap-2 rounded-2xl bg-gradient-to-r from-sky-400 to-teal-300 px-5 py-3 text-sm font-black text-slate-950 shadow-glow transition hover:scale-[1.02] disabled:cursor-not-allowed disabled:opacity-50">
+            <span class="button-label">Run linguistic analysis</span>
+            <span class="button-spinner hidden h-4 w-4 animate-spin rounded-full border-2 border-slate-950/20 border-t-slate-950"></span>
+          </button>
+          <button id="loadExample" class="rounded-2xl border border-white/10 bg-white/5 px-4 py-3 text-sm font-bold text-slate-200 transition hover:border-teal-300/40 hover:bg-teal-300/10">Load example</button>
+          <button id="clearText" class="rounded-2xl border border-white/10 bg-transparent px-4 py-3 text-sm font-bold text-slate-400 transition hover:border-red-300/40 hover:text-red-200">Clear</button>
+        </div>
+
+        <div id="analysisStatus" class="mt-5 hidden rounded-2xl border border-sky-300/20 bg-sky-300/10 p-4">
+          <div class="flex items-center gap-3">
+            <div class="h-5 w-5 animate-spin rounded-full border-2 border-sky-200/20 border-t-sky-200"></div>
+            <div>
+              <p class="text-sm font-bold text-sky-100">Processing pipeline</p>
+              <p class="text-xs text-sky-200/70">Tokenizing, tagging, grouping, extracting entities, and linking semantic relations...</p>
+            </div>
+          </div>
+          <div class="mt-4 h-1.5 overflow-hidden rounded-full bg-sky-950/70">
+            <div class="progress-line h-full rounded-full bg-gradient-to-r from-sky-300 to-teal-200"></div>
+          </div>
+        </div>
+      </section>
+    </section>
+
+    <section class="mb-8 rounded-[1.7rem] border border-white/10 bg-white/[.04] p-4 backdrop-blur-xl">
+      <div class="flex flex-wrap items-center justify-center gap-2" id="pipelineStrip"></div>
+    </section>
+
+    <section id="emptyState" class="rounded-[2rem] border border-dashed border-white/15 bg-white/[.03] p-10 text-center">
+      <div class="mx-auto flex h-16 w-16 items-center justify-center rounded-3xl border border-sky-300/20 bg-sky-300/10 text-xl font-black text-sky-200">EN+MM</div>
+      <h3 class="mt-5 text-2xl font-black text-white">Ready for analysis</h3>
+      <p class="mx-auto mt-2 max-w-xl text-sm leading-6 text-slate-400">Run the pipeline to inspect every stage. The Burmese analyzer also shows syllable segmentation, because Burmese text usually does not separate words with spaces.</p>
+    </section>
+
+    <section id="results" class="hidden space-y-8">
+      <div class="flex flex-wrap items-end justify-between gap-4">
+        <div>
+          <p class="text-xs font-bold uppercase tracking-[.24em] text-teal-200">analysis output</p>
+          <h2 class="mt-2 text-3xl font-black text-white">Linguistic dashboard</h2>
+        </div>
+        <div class="flex gap-2">
+          <button id="copyJson" class="rounded-xl border border-white/10 bg-white/5 px-4 py-2 text-sm font-bold text-slate-200 transition hover:border-sky-300/40 hover:bg-sky-300/10">Copy JSON</button>
+          <button id="downloadJson" class="rounded-xl bg-gradient-to-r from-sky-400 to-teal-300 px-4 py-2 text-sm font-black text-slate-950">Download JSON</button>
+        </div>
+      </div>
+
+      <div id="engineNotes" class="space-y-3"></div>
+      <div id="metrics" class="grid grid-cols-2 gap-3 md:grid-cols-4 xl:grid-cols-7"></div>
+
+      <div class="rounded-[1.7rem] border border-white/10 bg-panel p-5 shadow-card backdrop-blur-xl">
+        <div class="mb-4 flex flex-wrap items-center justify-between gap-3">
+          <div>
+            <h3 class="text-lg font-black text-white">Annotated input</h3>
+            <p class="text-sm text-slate-400">Named entities are highlighted inline when character positions are available.</p>
+          </div>
+          <span id="languageBadge" class="rounded-full border border-teal-300/30 bg-teal-300/10 px-3 py-1 text-xs font-bold text-teal-100"></span>
+        </div>
+        <div id="annotatedText" class="rounded-2xl bg-slate-950/60 p-5 text-lg leading-9 text-slate-100"></div>
+      </div>
+
+      <div class="sticky top-3 z-20 rounded-2xl border border-white/10 bg-slate-950/80 p-2 shadow-card backdrop-blur-xl">
+        <div id="featureNav" class="flex flex-wrap gap-2"></div>
+      </div>
+      <div id="featureSections" class="space-y-8"></div>
+    </section>
+  </div>
+
+  <div id="toast" class="fixed bottom-5 right-5 z-50 hidden rounded-2xl border border-emerald-300/30 bg-emerald-950/90 px-4 py-3 text-sm font-bold text-emerald-100 shadow-card"></div>
+  <script src="/static/app.js?v=20251216"></script>
+</body>
+</html>

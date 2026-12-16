@@ -1,0 +1,1684 @@
+{
+  "language": "english",
+  "language_label": "English",
+  "input_text": "Professor Maria Lopez visited Stanford University in California. The researchers were developing intelligent systems that help students learn modern languages.",
+  "engine": "NLTK + spaCy en_core_web_sm",
+  "notes": [
+    "English analysis uses trained tokenization, POS tagging, and NER models.",
+    "English syllable counts are vowel-group approximations intended for education, not exact phonetic measurements."
+  ],
+  "summary": {
+    "sentence_count": 2,
+    "word_token_count": 22,
+    "syllable_count": 48,
+    "stopword_count": 4,
+    "chunk_count": 11,
+    "entity_count": 3,
+    "wordnet_entry_count": 11
+  },
+  "tokenization": {
+    "sentences": [
+      "Professor Maria Lopez visited Stanford University in California.",
+      "The researchers were developing intelligent systems that help students learn modern languages."
+    ],
+    "words": [
+      "Professor",
+      "Maria",
+      "Lopez",
+      "visited",
+      "Stanford",
+      "University",
+      "in",
+      "California",
+      ".",
+      "The",
+      "researchers",
+      "were",
+      "developing",
+      "intelligent",
+      "systems",
+      "that",
+      "help",
+      "students",
+      "learn",
+      "modern",
+      "languages",
+      "."
+    ],
+    "syllables": [
+      "Professor",
+      "Maria",
+      "Lopez",
+      "visited",
+      "Stanford",
+      "University",
+      "in",
+      "California",
+      ".",
+      "The",
+      "researchers",
+      "were",
+      "developing",
+      "intelligent",
+      "systems",
+      "that",
+      "help",
+      "students",
+      "learn",
+      "modern",
+      "languages",
+      "."
+    ],
+    "word_label": "Word tokens",
+    "syllable_label": "English tokens"
+  },
+  "pos_tagging": [
+    {
+      "token": "Professor",
+      "tag": "NNP",
+      "description": "proper noun, singular"
+    },
+    {
+      "token": "Maria",
+      "tag": "NNP",
+      "description": "proper noun, singular"
+    },
+    {
+      "token": "Lopez",
+      "tag": "NNP",
+      "description": "proper noun, singular"
+    },
+    {
+      "token": "visited",
+      "tag": "VBD",
+      "description": "verb, past tense"
+    },
+    {
+      "token": "Stanford",
+      "tag": "NNP",
+      "description": "proper noun, singular"
+    },
+    {
+      "token": "University",
+      "tag": "NNP",
+      "description": "proper noun, singular"
+    },
+    {
+      "token": "in",
+      "tag": "IN",
+      "description": "preposition or subordinating conjunction"
+    },
+    {
+      "token": "California",
+      "tag": "NNP",
+      "description": "proper noun, singular"
+    },
+    {
+      "token": ".",
+      "tag": ".",
+      "description": "linguistic category"
+    },
+    {
+      "token": "The",
+      "tag": "DT",
+      "description": "determiner"
+    },
+    {
+      "token": "researchers",
+      "tag": "NNS",
+      "description": "common noun, plural"
+    },
+    {
+      "token": "were",
+      "tag": "VBD",
+      "description": "verb, past tense"
+    },
+    {
+      "token": "developing",
+      "tag": "VBG",
+      "description": "verb, gerund or present participle"
+    },
+    {
+      "token": "intelligent",
+      "tag": "JJ",
+      "description": "adjective"
+    },
+    {
+      "token": "systems",
+      "tag": "NNS",
+      "description": "common noun, plural"
+    },
+    {
+      "token": "that",
+      "tag": "WDT",
+      "description": "linguistic category"
+    },
+    {
+      "token": "help",
+      "tag": "VBP",
+      "description": "verb, non-third-person present"
+    },
+    {
+      "token": "students",
+      "tag": "NNS",
+      "description": "common noun, plural"
+    },
+    {
+      "token": "learn",
+      "tag": "VB",
+      "description": "verb, base form"
+    },
+    {
+      "token": "modern",
+      "tag": "JJ",
+      "description": "adjective"
+    },
+    {
+      "token": "languages",
+      "tag": "NNS",
+      "description": "common noun, plural"
+    },
+    {
+      "token": ".",
+      "tag": ".",
+      "description": "linguistic category"
+    }
+  ],
+  "morphological_analysis": [
+    {
+      "token": "Professor",
+      "root": "professor",
+      "stem": "professor",
+      "lemma": "professor",
+      "structure": "Professor → lemma:professor / stem:professor",
+      "changed": false,
+      "note": "WordNet lemmatization guided by the POS tag; Porter stemming is shown for comparison."
+    },
+    {
+      "token": "Maria",
+      "root": "maria",
+      "stem": "maria",
+      "lemma": "maria",
+      "structure": "Maria → lemma:maria / stem:maria",
+      "changed": false,
+      "note": "WordNet lemmatization guided by the POS tag; Porter stemming is shown for comparison."
+    },
+    {
+      "token": "Lopez",
+      "root": "lopez",
+      "stem": "lopez",
+      "lemma": "lopez",
+      "structure": "Lopez → lemma:lopez / stem:lopez",
+      "changed": false,
+      "note": "WordNet lemmatization guided by the POS tag; Porter stemming is shown for comparison."
+    },
+    {
+      "token": "visited",
+      "root": "visit",
+      "stem": "visit",
+      "lemma": "visit",
+      "structure": "visited → lemma:visit / stem:visit",
+      "changed": true,
+      "note": "WordNet lemmatization guided by the POS tag; Porter stemming is shown for comparison."
+    },
+    {
+      "token": "Stanford",
+      "root": "stanford",
+      "stem": "stanford",
+      "lemma": "stanford",
+      "structure": "Stanford → lemma:stanford / stem:stanford",
+      "changed": false,
+      "note": "WordNet lemmatization guided by the POS tag; Porter stemming is shown for comparison."
+    },
+    {
+      "token": "University",
+      "root": "university",
+      "stem": "univers",
+      "lemma": "university",
+      "structure": "University → lemma:university / stem:univers",
+      "changed": false,
+      "note": "WordNet lemmatization guided by the POS tag; Porter stemming is shown for comparison."
+    },
+    {
+      "token": "in",
+      "root": "in",
+      "stem": "in",
+      "lemma": "in",
+      "structure": "in → lemma:in / stem:in",
+      "changed": false,
+      "note": "WordNet lemmatization guided by the POS tag; Porter stemming is shown for comparison."
+    },
+    {
+      "token": "California",
+      "root": "california",
+      "stem": "california",
+      "lemma": "california",
+      "structure": "California → lemma:california / stem:california",
+      "changed": false,
+      "note": "WordNet lemmatization guided by the POS tag; Porter stemming is shown for comparison."
+    },
+    {
+      "token": ".",
+      "root": ".",
+      "stem": ".",
+      "lemma": ".",
+      "structure": ". → lemma:. / stem:.",
+      "changed": false,
+      "note": "WordNet lemmatization guided by the POS tag; Porter stemming is shown for comparison."
+    },
+    {
+      "token": "The",
+      "root": "the",
+      "stem": "the",
+      "lemma": "the",
+      "structure": "The → lemma:the / stem:the",
+      "changed": false,
+      "note": "WordNet lemmatization guided by the POS tag; Porter stemming is shown for comparison."
+    },
+    {
+      "token": "researchers",
+      "root": "researcher",
+      "stem": "research",
+      "lemma": "researcher",
+      "structure": "researchers → lemma:researcher / stem:research",
+      "changed": true,
+      "note": "WordNet lemmatization guided by the POS tag; Porter stemming is shown for comparison."
+    },
+    {
+      "token": "were",
+      "root": "be",
+      "stem": "were",
+      "lemma": "be",
+      "structure": "were → lemma:be / stem:were",
+      "changed": true,
+      "note": "WordNet lemmatization guided by the POS tag; Porter stemming is shown for comparison."
+    },
+    {
+      "token": "developing",
+      "root": "develop",
+      "stem": "develop",
+      "lemma": "develop",
+      "structure": "developing → lemma:develop / stem:develop",
+      "changed": true,
+      "note": "WordNet lemmatization guided by the POS tag; Porter stemming is shown for comparison."
+    },
+    {
+      "token": "intelligent",
+      "root": "intelligent",
+      "stem": "intellig",
+      "lemma": "intelligent",
+      "structure": "intelligent → lemma:intelligent / stem:intellig",
+      "changed": false,
+      "note": "WordNet lemmatization guided by the POS tag; Porter stemming is shown for comparison."
+    },
+    {
+      "token": "systems",
+      "root": "system",
+      "stem": "system",
+      "lemma": "system",
+      "structure": "systems → lemma:system / stem:system",
+      "changed": true,
+      "note": "WordNet lemmatization guided by the POS tag; Porter stemming is shown for comparison."
+    },
+    {
+      "token": "that",
+      "root": "that",
+      "stem": "that",
+      "lemma": "that",
+      "structure": "that → lemma:that / stem:that",
+      "changed": false,
+      "note": "WordNet lemmatization guided by the POS tag; Porter stemming is shown for comparison."
+    },
+    {
+      "token": "help",
+      "root": "help",
+      "stem": "help",
+      "lemma": "help",
+      "structure": "help → lemma:help / stem:help",
+      "changed": false,
+      "note": "WordNet lemmatization guided by the POS tag; Porter stemming is shown for comparison."
+    },
+    {
+      "token": "students",
+      "root": "student",
+      "stem": "student",
+      "lemma": "student",
+      "structure": "students → lemma:student / stem:student",
+      "changed": true,
+      "note": "WordNet lemmatization guided by the POS tag; Porter stemming is shown for comparison."
+    },
+    {
+      "token": "learn",
+      "root": "learn",
+      "stem": "learn",
+      "lemma": "learn",
+      "structure": "learn → lemma:learn / stem:learn",
+      "changed": false,
+      "note": "WordNet lemmatization guided by the POS tag; Porter stemming is shown for comparison."
+    },
+    {
+      "token": "modern",
+      "root": "modern",
+      "stem": "modern",
+      "lemma": "modern",
+      "structure": "modern → lemma:modern / stem:modern",
+      "changed": false,
+      "note": "WordNet lemmatization guided by the POS tag; Porter stemming is shown for comparison."
+    },
+    {
+      "token": "languages",
+      "root": "language",
+      "stem": "languag",
+      "lemma": "language",
+      "structure": "languages → lemma:language / stem:languag",
+      "changed": true,
+      "note": "WordNet lemmatization guided by the POS tag; Porter stemming is shown for comparison."
+    },
+    {
+      "token": ".",
+      "root": ".",
+      "stem": ".",
+      "lemma": ".",
+      "structure": ". → lemma:. / stem:.",
+      "changed": false,
+      "note": "WordNet lemmatization guided by the POS tag; Porter stemming is shown for comparison."
+    }
+  ],
+  "stopword_removal": {
+    "kept_tokens": [
+      "Professor",
+      "Maria",
+      "Lopez",
+      "visited",
+      "Stanford",
+      "University",
+      "California",
+      ".",
+      "researchers",
+      "developing",
+      "intelligent",
+      "systems",
+      "help",
+      "students",
+      "learn",
+      "modern",
+      "languages",
+      "."
+    ],
+    "removed_stopwords": [
+      "in",
+      "The",
+      "were",
+      "that"
+    ],
+    "stopword_list_size": 198
+  },
+  "chunking": {
+    "chunks": [
+      {
+        "type": "NP",
+        "text": "Professor Maria Lopez",
+        "tokens": [
+          "Professor",
+          "Maria",
+          "Lopez"
+        ],
+        "pos_tags": [
+          "NNP",
+          "NNP",
+          "NNP"
+        ],
+        "start": 0,
+        "end": 2,
+        "features": {
+          "source": "NLTK RegexpParser"
+        }
+      },
+      {
+        "type": "VP",
+        "text": "visited",
+        "tokens": [
+          "visited"
+        ],
+        "pos_tags": [
+          "VBD"
+        ],
+        "start": 3,
+        "end": 3,
+        "features": {
+          "source": "NLTK RegexpParser"
+        }
+      },
+      {
+        "type": "NP",
+        "text": "Stanford University",
+        "tokens": [
+          "Stanford",
+          "University"
+        ],
+        "pos_tags": [
+          "NNP",
+          "NNP"
+        ],
+        "start": 4,
+        "end": 5,
+        "features": {
+          "source": "NLTK RegexpParser"
+        }
+      },
+      {
+        "type": "PP",
+        "text": "in California",
+        "tokens": [
+          "in",
+          "California"
+        ],
+        "pos_tags": [
+          "IN",
+          "NNP"
+        ],
+        "start": 6,
+        "end": 7,
+        "features": {
+          "source": "NLTK RegexpParser"
+        }
+      },
+      {
+        "type": "NP",
+        "text": "The researchers",
+        "tokens": [
+          "The",
+          "researchers"
+        ],
+        "pos_tags": [
+          "DT",
+          "NNS"
+        ],
+        "start": 9,
+        "end": 10,
+        "features": {
+          "source": "NLTK RegexpParser"
+        }
+      },
+      {
+        "type": "VP",
+        "text": "were developing",
+        "tokens": [
+          "were",
+          "developing"
+        ],
+        "pos_tags": [
+          "VBD",
+          "VBG"
+        ],
+        "start": 11,
+        "end": 12,
+        "features": {
+          "source": "NLTK RegexpParser"
+        }
+      },
+      {
+        "type": "NP",
+        "text": "intelligent systems",
+        "tokens": [
+          "intelligent",
+          "systems"
+        ],
+        "pos_tags": [
+          "JJ",
+          "NNS"
+        ],
+        "start": 13,
+        "end": 14,
+        "features": {
+          "source": "NLTK RegexpParser"
+        }
+      },
+      {
+        "type": "VP",
+        "text": "help",
+        "tokens": [
+          "help"
+        ],
+        "pos_tags": [
+          "VBP"
+        ],
+        "start": 16,
+        "end": 16,
+        "features": {
+          "source": "NLTK RegexpParser"
+        }
+      },
+      {
+        "type": "NP",
+        "text": "students",
+        "tokens": [
+          "students"
+        ],
+        "pos_tags": [
+          "NNS"
+        ],
+        "start": 17,
+        "end": 17,
+        "features": {
+          "source": "NLTK RegexpParser"
+        }
+      },
+      {
+        "type": "VP",
+        "text": "learn",
+        "tokens": [
+          "learn"
+        ],
+        "pos_tags": [
+          "VB"
+        ],
+        "start": 18,
+        "end": 18,
+        "features": {
+          "source": "NLTK RegexpParser"
+        }
+      },
+      {
+        "type": "NP",
+        "text": "modern languages",
+        "tokens": [
+          "modern",
+          "languages"
+        ],
+        "pos_tags": [
+          "JJ",
+          "NNS"
+        ],
+        "start": 19,
+        "end": 20,
+        "features": {
+          "source": "NLTK RegexpParser"
+        }
+      }
+    ],
+    "tree": "(S\n  (NP Professor/NNP Maria/NNP Lopez/NNP)\n  (VP visited/VBD)\n  (NP Stanford/NNP University/NNP)\n  (PP in/IN California/NNP)\n  ./.\n  (NP The/DT researchers/NNS)\n  (VP were/VBD developing/VBG)\n  (NP intelligent/JJ systems/NNS)\n  that/WDT\n  (VP help/VBP)\n  (NP students/NNS)\n  (VP learn/VB)\n  (NP modern/JJ languages/NNS)\n  ./.)",
+    "grammar": "PP: {<IN|TO><DT>?<JJ.*>*<NN.*>+}; VP: {<MD>?<VB.*><RB.*>*<VB.*>*}; NP: {<DT>?<JJ.*>*<NN.*>+}"
+  },
+  "named_entity_recognition": [
+    {
+      "text": "Maria Lopez",
+      "label": "PERSON",
+      "description": "People, including fictional",
+      "start_char": 10,
+      "end_char": 21,
+      "start_token": 1,
+      "end_token": 2
+    },
+    {
+      "text": "Stanford University",
+      "label": "ORG",
+      "description": "Companies, agencies, institutions, etc.",
+      "start_char": 30,
+      "end_char": 49,
+      "start_token": 4,
+      "end_token": 5
+    },
+    {
+      "text": "California",
+      "label": "GPE",
+      "description": "Countries, cities, states",
+      "start_char": 53,
+      "end_char": 63,
+      "start_token": 7,
+      "end_token": 7
+    }
+  ],
+  "wordnet": {
+    "available": true,
+    "entries": [
+      {
+        "term": "visited",
+        "lookup_term": "visit",
+        "pos": "v",
+        "status": "covered",
+        "synsets": [
+          {
+            "name": "visit.v.01",
+            "pos": "v",
+            "definition": "go to see a place, as for entertainment",
+            "examples": [
+              "We went to see the Eiffel Tower in the morning"
+            ],
+            "lemmas": [
+              "visit",
+              "see"
+            ],
+            "synonyms": [
+              "see"
+            ],
+            "antonyms": [],
+            "hypernyms": [
+              {
+                "name": "tour.v.01",
+                "label": "tour",
+                "definition": "make a tour of a certain place"
+              }
+            ],
+            "hyponyms": [
+              {
+                "name": "take_in.v.04",
+                "label": "take in",
+                "definition": "visit for entertainment"
+              }
+            ]
+          },
+          {
+            "name": "travel_to.v.01",
+            "pos": "v",
+            "definition": "go to certain places as for sightseeing",
+            "examples": [
+              "Did you ever visit Paris?"
+            ],
+            "lemmas": [
+              "travel to",
+              "visit"
+            ],
+            "synonyms": [
+              "travel to"
+            ],
+            "antonyms": [],
+            "hypernyms": [
+              {
+                "name": "travel.v.03",
+                "label": "travel",
+                "definition": "make a trip for pleasure"
+              }
+            ],
+            "hyponyms": [
+              {
+                "name": "frequent.v.02",
+                "label": "frequent",
+                "definition": "be a regular or frequent visitor to a certain place"
+              },
+              {
+                "name": "sightsee.v.01",
+                "label": "sightsee",
+                "definition": "visit famous or interesting sights"
+              }
+            ]
+          },
+          {
+            "name": "visit.v.03",
+            "pos": "v",
+            "definition": "pay a brief visit",
+            "examples": [
+              "The mayor likes to call on some of the prominent citizens"
+            ],
+            "lemmas": [
+              "visit",
+              "call in",
+              "call"
+            ],
+            "synonyms": [
+              "call in",
+              "call"
+            ],
+            "antonyms": [],
+            "hypernyms": [
+              {
+                "name": "meet.v.02",
+                "label": "meet",
+                "definition": "get together socially or for a specific purpose"
+              }
+            ],
+            "hyponyms": [
+              {
+                "name": "see.v.12",
+                "label": "see",
+                "definition": "go to see for a social visit"
+              },
+              {
+                "name": "drop_by.v.01",
+                "label": "drop by",
+                "definition": "visit informally and spontaneously"
+              },
+              {
+                "name": "see.v.11",
+                "label": "see",
+                "definition": "go to see for professional or business reasons"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "term": "researchers",
+        "lookup_term": "researcher",
+        "pos": "n",
+        "status": "covered",
+        "synsets": [
+          {
+            "name": "research_worker.n.01",
+            "pos": "n",
+            "definition": "a scientist who devotes himself to doing research",
+            "examples": [],
+            "lemmas": [
+              "research worker",
+              "researcher",
+              "investigator"
+            ],
+            "synonyms": [
+              "research worker",
+              "investigator"
+            ],
+            "antonyms": [],
+            "hypernyms": [
+              {
+                "name": "scientist.n.01",
+                "label": "scientist",
+                "definition": "a person with advanced knowledge of one or more sciences"
+              }
+            ],
+            "hyponyms": [
+              {
+                "name": "postdoc.n.02",
+                "label": "postdoc",
+                "definition": "a scholar or researcher who is involved in academic study beyond the level of a doctoral degree"
+              },
+              {
+                "name": "experimenter.n.01",
+                "label": "experimenter",
+                "definition": "a research worker who conducts experiments"
+              },
+              {
+                "name": "boffin.n.01",
+                "label": "boffin",
+                "definition": "(British slang) a scientist or technician engaged in military research"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "term": "were",
+        "lookup_term": "be",
+        "pos": "v",
+        "status": "covered",
+        "synsets": [
+          {
+            "name": "be.v.01",
+            "pos": "v",
+            "definition": "have the quality of being; (copula, used with an adjective or a predicate noun)",
+            "examples": [
+              "John is rich",
+              "This is not a good answer"
+            ],
+            "lemmas": [
+              "be"
+            ],
+            "synonyms": [],
+            "antonyms": [],
+            "hypernyms": [],
+            "hyponyms": [
+              {
+                "name": "head.v.04",
+                "label": "head",
+                "definition": "be the first or leading member of (a group) and excel"
+              },
+              {
+                "name": "promise.v.04",
+                "label": "promise",
+                "definition": "give grounds for expectations"
+              },
+              {
+                "name": "distribute.v.09",
+                "label": "distribute",
+                "definition": "be mathematically distributive"
+              }
+            ]
+          },
+          {
+            "name": "be.v.02",
+            "pos": "v",
+            "definition": "be identical to; be someone or something",
+            "examples": [
+              "The president of the company is John Smith",
+              "This is my house"
+            ],
+            "lemmas": [
+              "be"
+            ],
+            "synonyms": [],
+            "antonyms": [],
+            "hypernyms": [],
+            "hyponyms": []
+          },
+          {
+            "name": "be.v.03",
+            "pos": "v",
+            "definition": "occupy a certain position or area; be somewhere",
+            "examples": [
+              "Where is my umbrella?",
+              "The toolshed is in the back"
+            ],
+            "lemmas": [
+              "be"
+            ],
+            "synonyms": [],
+            "antonyms": [],
+            "hypernyms": [],
+            "hyponyms": [
+              {
+                "name": "run.v.03",
+                "label": "run",
+                "definition": "stretch out over a distance, space, time, or scope; run or extend between two points or beyond a certain point"
+              },
+              {
+                "name": "face.v.04",
+                "label": "face",
+                "definition": "be opposite"
+              },
+              {
+                "name": "lie.v.06",
+                "label": "lie",
+                "definition": "have a place in relation to something else"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "term": "developing",
+        "lookup_term": "develop",
+        "pos": "v",
+        "status": "covered",
+        "synsets": [
+          {
+            "name": "develop.v.01",
+            "pos": "v",
+            "definition": "make something new, such as a product or a mental or artistic creation",
+            "examples": [
+              "Her company developed a new kind of building material that withstands all kinds of weather",
+              "They developed a new technique"
+            ],
+            "lemmas": [
+              "develop"
+            ],
+            "synonyms": [],
+            "antonyms": [],
+            "hypernyms": [
+              {
+                "name": "create.v.02",
+                "label": "create",
+                "definition": "bring into existence"
+              }
+            ],
+            "hyponyms": [
+              {
+                "name": "build.v.06",
+                "label": "build",
+                "definition": "give form to, according to a plan"
+              }
+            ]
+          },
+          {
+            "name": "evolve.v.01",
+            "pos": "v",
+            "definition": "work out",
+            "examples": [
+              "We have developed a new theory of evolution"
+            ],
+            "lemmas": [
+              "evolve",
+              "germinate",
+              "develop"
+            ],
+            "synonyms": [
+              "evolve",
+              "germinate"
+            ],
+            "antonyms": [],
+            "hypernyms": [
+              {
+                "name": "create_by_mental_act.v.01",
+                "label": "create by mental act",
+                "definition": "create mentally and abstractly rather than with one's hands"
+              }
+            ],
+            "hyponyms": []
+          },
+          {
+            "name": "develop.v.03",
+            "pos": "v",
+            "definition": "gain through experience",
+            "examples": [
+              "I acquired a strong aversion to television",
+              "Children must develop a sense of right and wrong"
+            ],
+            "lemmas": [
+              "develop",
+              "acquire",
+              "evolve"
+            ],
+            "synonyms": [
+              "acquire",
+              "evolve"
+            ],
+            "antonyms": [],
+            "hypernyms": [
+              {
+                "name": "change.v.02",
+                "label": "change",
+                "definition": "undergo a change; become different in essence; losing one's or its original nature"
+              }
+            ],
+            "hyponyms": []
+          }
+        ]
+      },
+      {
+        "term": "intelligent",
+        "lookup_term": "intelligent",
+        "pos": "a",
+        "status": "covered",
+        "synsets": [
+          {
+            "name": "intelligent.a.01",
+            "pos": "a",
+            "definition": "having the capacity for thought and reason especially to a high degree",
+            "examples": [
+              "is there intelligent life in the universe?",
+              "an intelligent question"
+            ],
+            "lemmas": [
+              "intelligent"
+            ],
+            "synonyms": [],
+            "antonyms": [
+              "unintelligent"
+            ],
+            "hypernyms": [],
+            "hyponyms": []
+          },
+          {
+            "name": "intelligent.s.01",
+            "pos": "s",
+            "definition": "possessing sound knowledge",
+            "examples": [
+              "well-informed readers"
+            ],
+            "lemmas": [
+              "intelligent",
+              "well-informed"
+            ],
+            "synonyms": [
+              "well-informed"
+            ],
+            "antonyms": [],
+            "hypernyms": [],
+            "hyponyms": []
+          },
+          {
+            "name": "healthy.s.03",
+            "pos": "s",
+            "definition": "exercising or showing good judgment",
+            "examples": [
+              "healthy scepticism",
+              "a healthy fear of rattlesnakes"
+            ],
+            "lemmas": [
+              "healthy",
+              "intelligent",
+              "levelheaded",
+              "level-headed",
+              "sound"
+            ],
+            "synonyms": [
+              "healthy",
+              "levelheaded",
+              "level-headed",
+              "sound"
+            ],
+            "antonyms": [],
+            "hypernyms": [],
+            "hyponyms": []
+          }
+        ]
+      },
+      {
+        "term": "systems",
+        "lookup_term": "system",
+        "pos": "n",
+        "status": "covered",
+        "synsets": [
+          {
+            "name": "system.n.01",
+            "pos": "n",
+            "definition": "instrumentality that combines interrelated interacting artifacts designed to work as a coherent entity",
+            "examples": [
+              "he bought a new stereo system",
+              "the system consists of a motor and a small computer"
+            ],
+            "lemmas": [
+              "system"
+            ],
+            "synonyms": [],
+            "antonyms": [],
+            "hypernyms": [
+              {
+                "name": "instrumentality.n.03",
+                "label": "instrumentality",
+                "definition": "an artifact (or system of artifacts) that is instrumental in accomplishing some end"
+              }
+            ],
+            "hyponyms": [
+              {
+                "name": "network.n.05",
+                "label": "network",
+                "definition": "(electronics) a system of interconnected electronic components or circuits"
+              },
+              {
+                "name": "propulsion_system.n.01",
+                "label": "propulsion system",
+                "definition": "a system that provides a propelling or driving force"
+              },
+              {
+                "name": "navigational_system.n.01",
+                "label": "navigational system",
+                "definition": "a system that provides information useful in determining the position and course of a ship or aircraft"
+              }
+            ]
+          },
+          {
+            "name": "system.n.02",
+            "pos": "n",
+            "definition": "a group of independent but interrelated elements comprising a unified whole",
+            "examples": [
+              "a vast system of production and distribution and consumption keep the country going"
+            ],
+            "lemmas": [
+              "system",
+              "scheme"
+            ],
+            "synonyms": [
+              "scheme"
+            ],
+            "antonyms": [],
+            "hypernyms": [
+              {
+                "name": "group.n.01",
+                "label": "group",
+                "definition": "any number of entities (members) considered as a unit"
+              }
+            ],
+            "hyponyms": [
+              {
+                "name": "machinery.n.02",
+                "label": "machinery",
+                "definition": "a system of means and activities whereby a social institution functions"
+              },
+              {
+                "name": "body.n.06",
+                "label": "body",
+                "definition": "a collection of particulars considered as a system"
+              },
+              {
+                "name": "shebang.n.01",
+                "label": "shebang",
+                "definition": "an entire system; used in the phrase `the whole shebang'"
+              }
+            ]
+          },
+          {
+            "name": "system.n.03",
+            "pos": "n",
+            "definition": "(physical chemistry) a sample of matter in which substances in different phases are in equilibrium",
+            "examples": [
+              "in a static system oil cannot be replaced by water on a surface",
+              "a system generating hydrogen peroxide"
+            ],
+            "lemmas": [
+              "system"
+            ],
+            "synonyms": [],
+            "antonyms": [],
+            "hypernyms": [
+              {
+                "name": "matter.n.03",
+                "label": "matter",
+                "definition": "that which has mass and occupies space"
+              }
+            ],
+            "hyponyms": []
+          }
+        ]
+      },
+      {
+        "term": "help",
+        "lookup_term": "help",
+        "pos": "v",
+        "status": "covered",
+        "synsets": [
+          {
+            "name": "help.v.01",
+            "pos": "v",
+            "definition": "give help or assistance; be of service",
+            "examples": [
+              "Everyone helped out during the earthquake",
+              "Can you help me carry this table?"
+            ],
+            "lemmas": [
+              "help",
+              "assist",
+              "aid"
+            ],
+            "synonyms": [
+              "assist",
+              "aid"
+            ],
+            "antonyms": [],
+            "hypernyms": [
+              {
+                "name": "support.v.01",
+                "label": "support",
+                "definition": "give moral or psychological support, aid, or courage to"
+              }
+            ],
+            "hyponyms": [
+              {
+                "name": "bootstrap.v.01",
+                "label": "bootstrap",
+                "definition": "help oneself, often through improvised means"
+              },
+              {
+                "name": "help_out.v.01",
+                "label": "help out",
+                "definition": "be of help, as in a particular situation of need"
+              },
+              {
+                "name": "care.v.02",
+                "label": "care",
+                "definition": "provide care for"
+              }
+            ]
+          },
+          {
+            "name": "help.v.02",
+            "pos": "v",
+            "definition": "improve the condition of",
+            "examples": [
+              "These pills will help the patient"
+            ],
+            "lemmas": [
+              "help",
+              "aid"
+            ],
+            "synonyms": [
+              "aid"
+            ],
+            "antonyms": [],
+            "hypernyms": [
+              {
+                "name": "better.v.02",
+                "label": "better",
+                "definition": "to make better"
+              }
+            ],
+            "hyponyms": [
+              {
+                "name": "bring_around.v.02",
+                "label": "bring around",
+                "definition": "provide a cure for, make healthy again"
+              },
+              {
+                "name": "benefit.v.02",
+                "label": "benefit",
+                "definition": "be beneficial for"
+              }
+            ]
+          },
+          {
+            "name": "help.v.03",
+            "pos": "v",
+            "definition": "be of use",
+            "examples": [
+              "This will help to prevent accidents"
+            ],
+            "lemmas": [
+              "help",
+              "facilitate"
+            ],
+            "synonyms": [
+              "facilitate"
+            ],
+            "antonyms": [],
+            "hypernyms": [
+              {
+                "name": "serve.v.03",
+                "label": "serve",
+                "definition": "contribute or conduce to"
+              }
+            ],
+            "hyponyms": []
+          }
+        ]
+      },
+      {
+        "term": "students",
+        "lookup_term": "student",
+        "pos": "n",
+        "status": "covered",
+        "synsets": [
+          {
+            "name": "student.n.01",
+            "pos": "n",
+            "definition": "a learner who is enrolled in an educational institution",
+            "examples": [],
+            "lemmas": [
+              "student",
+              "pupil",
+              "educatee"
+            ],
+            "synonyms": [
+              "pupil",
+              "educatee"
+            ],
+            "antonyms": [],
+            "hypernyms": [
+              {
+                "name": "enrollee.n.01",
+                "label": "enrollee",
+                "definition": "a person who enrolls in (or is enrolled in) a class or course of study"
+              }
+            ],
+            "hyponyms": [
+              {
+                "name": "law_student.n.01",
+                "label": "law student",
+                "definition": "a student in law school"
+              },
+              {
+                "name": "withdrawer.n.05",
+                "label": "withdrawer",
+                "definition": "a student who withdraws from the educational institution in which he or she was enrolled"
+              },
+              {
+                "name": "wykehamist.n.01",
+                "label": "wykehamist",
+                "definition": "a student enrolled in (or graduated from) Winchester College"
+              }
+            ]
+          },
+          {
+            "name": "scholar.n.01",
+            "pos": "n",
+            "definition": "a learned person (especially in the humanities); someone who by long study has gained mastery in one or more disciplines",
+            "examples": [],
+            "lemmas": [
+              "scholar",
+              "scholarly person",
+              "bookman",
+              "student"
+            ],
+            "synonyms": [
+              "scholar",
+              "scholarly person",
+              "bookman"
+            ],
+            "antonyms": [],
+            "hypernyms": [
+              {
+                "name": "intellectual.n.01",
+                "label": "intellectual",
+                "definition": "a person who uses the mind creatively"
+              }
+            ],
+            "hyponyms": [
+              {
+                "name": "theologian.n.01",
+                "label": "theologian",
+                "definition": "someone who is learned in theology or who speculates about theology"
+              },
+              {
+                "name": "scholiast.n.01",
+                "label": "scholiast",
+                "definition": "a scholar who writes explanatory notes on an author (especially an ancient commentator on a classical author)"
+              },
+              {
+                "name": "licentiate.n.01",
+                "label": "licentiate",
+                "definition": "holds a license (degree) from a (European) university"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "term": "learn",
+        "lookup_term": "learn",
+        "pos": "v",
+        "status": "covered",
+        "synsets": [
+          {
+            "name": "learn.v.01",
+            "pos": "v",
+            "definition": "gain knowledge or skills",
+            "examples": [
+              "She learned dancing from her sister",
+              "I learned Sanskrit"
+            ],
+            "lemmas": [
+              "learn",
+              "larn",
+              "acquire"
+            ],
+            "synonyms": [
+              "larn",
+              "acquire"
+            ],
+            "antonyms": [],
+            "hypernyms": [],
+            "hyponyms": [
+              {
+                "name": "relearn.v.01",
+                "label": "relearn",
+                "definition": "learn something again, as after having forgotten or neglected it"
+              },
+              {
+                "name": "catch_up.v.02",
+                "label": "catch up",
+                "definition": "learn belatedly; find out about something after it happened"
+              },
+              {
+                "name": "absorb.v.02",
+                "label": "absorb",
+                "definition": "take up mentally"
+              }
+            ]
+          },
+          {
+            "name": "learn.v.02",
+            "pos": "v",
+            "definition": "get to know or become aware of, usually accidentally",
+            "examples": [
+              "I learned that she has two grown-up children",
+              "I see that you have been promoted"
+            ],
+            "lemmas": [
+              "learn",
+              "hear",
+              "get word",
+              "get wind",
+              "pick up",
+              "find out",
+              "get a line",
+              "discover"
+            ],
+            "synonyms": [
+              "hear",
+              "get word",
+              "get wind",
+              "pick up",
+              "find out",
+              "get a line",
+              "discover",
+              "see"
+            ],
+            "antonyms": [],
+            "hypernyms": [],
+            "hyponyms": [
+              {
+                "name": "get_the_goods.v.01",
+                "label": "get the goods",
+                "definition": "discover some bad or hidden information about"
+              },
+              {
+                "name": "discover.v.04",
+                "label": "discover",
+                "definition": "make a discovery"
+              },
+              {
+                "name": "ascertain.v.04",
+                "label": "ascertain",
+                "definition": "learn or discover with certainty"
+              }
+            ]
+          },
+          {
+            "name": "memorize.v.01",
+            "pos": "v",
+            "definition": "commit to memory; learn by heart",
+            "examples": [
+              "Have you memorized your lines for the play yet?"
+            ],
+            "lemmas": [
+              "memorize",
+              "memorise",
+              "con",
+              "learn"
+            ],
+            "synonyms": [
+              "memorize",
+              "memorise",
+              "con"
+            ],
+            "antonyms": [],
+            "hypernyms": [
+              {
+                "name": "study.v.05",
+                "label": "study",
+                "definition": "learn by reading books"
+              }
+            ],
+            "hyponyms": [
+              {
+                "name": "understudy.v.01",
+                "label": "understudy",
+                "definition": "be an understudy or alternate for a role"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "term": "modern",
+        "lookup_term": "modern",
+        "pos": "a",
+        "status": "covered",
+        "synsets": [
+          {
+            "name": "modern.a.01",
+            "pos": "a",
+            "definition": "belonging to the modern era; since the Middle Ages",
+            "examples": [
+              "modern art",
+              "modern furniture"
+            ],
+            "lemmas": [
+              "modern"
+            ],
+            "synonyms": [],
+            "antonyms": [
+              "nonmodern"
+            ],
+            "hypernyms": [],
+            "hyponyms": []
+          },
+          {
+            "name": "mod.s.01",
+            "pos": "s",
+            "definition": "relating to a recently developed fashion or style",
+            "examples": [
+              "their offices are in a modern skyscraper",
+              "tables in modernistic designs"
+            ],
+            "lemmas": [
+              "mod",
+              "modern",
+              "modernistic"
+            ],
+            "synonyms": [
+              "mod",
+              "modernistic"
+            ],
+            "antonyms": [],
+            "hypernyms": [],
+            "hyponyms": []
+          },
+          {
+            "name": "modern.s.02",
+            "pos": "s",
+            "definition": "characteristic of present-day art and music and literature and architecture",
+            "examples": [],
+            "lemmas": [
+              "modern"
+            ],
+            "synonyms": [],
+            "antonyms": [],
+            "hypernyms": [],
+            "hyponyms": []
+          }
+        ]
+      },
+      {
+        "term": "languages",
+        "lookup_term": "language",
+        "pos": "n",
+        "status": "covered",
+        "synsets": [
+          {
+            "name": "language.n.01",
+            "pos": "n",
+            "definition": "a systematic means of communicating by the use of sounds or conventional symbols",
+            "examples": [
+              "he taught foreign languages",
+              "the language introduced is standard throughout the text"
+            ],
+            "lemmas": [
+              "language",
+              "linguistic communication"
+            ],
+            "synonyms": [
+              "linguistic communication"
+            ],
+            "antonyms": [],
+            "hypernyms": [
+              {
+                "name": "communication.n.02",
+                "label": "communication",
+                "definition": "something that is communicated by or to or between people or groups"
+              }
+            ],
+            "hyponyms": [
+              {
+                "name": "object_language.n.02",
+                "label": "object language",
+                "definition": "the language into which a text written in another language is to be translated"
+              },
+              {
+                "name": "indigenous_language.n.01",
+                "label": "indigenous language",
+                "definition": "a language that originated in a specified place and was not brought to that place from elsewhere"
+              },
+              {
+                "name": "usage.n.03",
+                "label": "usage",
+                "definition": "the customary manner in which a language (or a form of a language) is spoken or written"
+              }
+            ]
+          },
+          {
+            "name": "speech.n.02",
+            "pos": "n",
+            "definition": "(language) communication by word of mouth",
+            "examples": [
+              "his speech was garbled",
+              "he uttered harsh language"
+            ],
+            "lemmas": [
+              "speech",
+              "speech communication",
+              "spoken communication",
+              "spoken language",
+              "language",
+              "voice communication",
+              "oral communication"
+            ],
+            "synonyms": [
+              "speech",
+              "speech communication",
+              "spoken communication",
+              "spoken language",
+              "voice communication",
+              "oral communication"
+            ],
+            "antonyms": [],
+            "hypernyms": [
+              {
+                "name": "auditory_communication.n.01",
+                "label": "auditory communication",
+                "definition": "communication that relies on hearing"
+              }
+            ],
+            "hyponyms": [
+              {
+                "name": "conversation.n.01",
+                "label": "conversation",
+                "definition": "the use of speech for informal exchange of views or ideas or information etc."
+              },
+              {
+                "name": "spell.n.04",
+                "label": "spell",
+                "definition": "a verbal formula believed to have magical force"
+              },
+              {
+                "name": "discussion.n.02",
+                "label": "discussion",
+                "definition": "an exchange of views on some topic"
+              }
+            ]
+          },
+          {
+            "name": "lyric.n.01",
+            "pos": "n",
+            "definition": "the text of a popular song or musical-comedy number",
+            "examples": [
+              "his compositions always started with the lyrics",
+              "he wrote both words and music"
+            ],
+            "lemmas": [
+              "lyric",
+              "words",
+              "language"
+            ],
+            "synonyms": [
+              "lyric",
+              "words"
+            ],
+            "antonyms": [],
+            "hypernyms": [
+              {
+                "name": "text.n.01",
+                "label": "text",
+                "definition": "the words of something written"
+              }
+            ],
+            "hyponyms": [
+              {
+                "name": "love_lyric.n.01",
+                "label": "love lyric",
+                "definition": "the lyric of a love song"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "coverage": {
+      "candidate_terms": 11,
+      "covered_terms": 11,
+      "shown_terms": 11
+    },
+    "notes": [
+      "WordNet entries are looked up with lemmatized content words and the POS tag, reducing incorrect senses caused by inflected forms.",
+      "Proper nouns are excluded because they are handled more appropriately by named entity recognition than by WordNet.",
+      "Only the first few senses per word are shown for readability; WordNet may contain additional senses."
+    ]
+  }
+}
