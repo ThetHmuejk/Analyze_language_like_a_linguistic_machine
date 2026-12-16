@@ -35,6 +35,7 @@ NLTK data is downloaded automatically on first use.
 ## Run the web application
 
 ```bash
+.venv\Scripts\Activate.ps1
 uvicorn main:app --reload
 ```
 
